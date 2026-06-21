@@ -1,0 +1,24 @@
+order_region,revenue,orders,average_order_value
+"Western Europe",5894380.66,10010,217.43
+"Central America",5665711.99,9396,199.91
+"South America",2960881.35,4979,198.25
+"Northern Europe",2155830.61,3716,220.16
+"Southern Europe",2047918.78,3543,217.15
+Oceania,2016654.16,4362,198.72
+"Southeast Asia",1932495.53,4356,202.59
+Caribbean,1651019.30,2806,198.49
+"West of USA ",1571415.93,2667,196.60
+"South Asia",1553680.89,3335,200.97
+"Eastern Asia",1486401.31,3318,204.18
+"East of USA",1371111.96,2323,198.28
+"West Asia",1174671.76,2022,195.49
+"US Center ",1151355.75,1935,195.58
+"South of  USA ",785783.93,1345,194.26
+"Eastern Europe",774266.55,1292,197.52
+"West Africa",727951.18,1223,196.96
+"North Africa",634752.21,1064,196.40
+"East Africa",376234.89,613,203.15
+"Central Africa",327263.01,556,195.15
+"Southern Africa",228251.59,398,197.28
+Canada,186861.04,309,194.85
+"Central Asia",109839.93,184,198.63
