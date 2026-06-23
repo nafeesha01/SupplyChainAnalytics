@@ -1,0 +1,145 @@
+# Business Report
+
+## Supply Chain Analytics Project
+
+### Executive Summary
+
+This project presents an end-to-end Supply Chain Analytics solution developed using Python, MySQL, SQL, Excel, and Power BI. The objective of the project is to transform raw supply chain transactional data into meaningful business insights that support strategic decision-making.
+
+The project follows the complete analytics lifecycle, including data cleaning, exploratory data analysis, feature engineering, database design, SQL-based business analysis, and interactive dashboard development.
+
+---
+
+# Business Problem
+
+Large retail and supply chain companies generate massive amounts of transactional data every day. Business leaders require accurate and timely insights to improve operational efficiency, optimize inventory, increase profitability, and enhance customer satisfaction.
+
+This project aims to analyze supply chain performance and identify opportunities for improvement using data analytics techniques.
+
+---
+
+# Business Objectives
+
+• Analyze sales performance across different regions.
+
+• Identify the highest revenue-generating products and categories.
+
+• Analyze customer purchasing behavior.
+
+• Evaluate shipping performance.
+
+• Measure business profitability.
+
+• Build an executive dashboard for decision-makers.
+
+---
+
+# Dataset Overview
+
+Dataset: DataCo Supply Chain Dataset
+
+Original Records: 180,519
+
+Original Columns: 53
+
+Customers: 20,652
+
+Orders: 65,752
+
+Products: 118
+
+Categories: 51
+
+Markets: 5
+
+---
+
+# Data Cleaning
+
+The following preprocessing steps were performed:
+
+• Removed columns containing 100% missing values.
+
+• Converted date columns into datetime format.
+
+• Standardized column names using snake_case.
+
+• Investigated missing values.
+
+• Removed duplicate columns.
+
+• Performed data validation.
+
+• Created business features including profit margin and shipping delay.
+
+• Exported normalized datasets for SQL analysis.
+
+---
+
+# Exploratory Data Analysis
+
+Major findings include:
+
+Total Revenue: $36,784,735.01
+
+Average Order Value: $559.45
+
+Average Profit Margin: 10.83%
+
+Average Shipping Delay: 0.57 Days
+
+Best Performing Month: September 2017
+
+Largest Customer Segment: Consumer
+
+Highest Revenue Region: Western Europe
+
+Top Revenue Category: Fishing
+
+ABC and XYZ inventory analyses were performed to prioritize inventory and understand demand variability.
+
+---
+
+# Dashboard Overview
+
+The Power BI dashboard contains four interactive pages:
+
+1. Executive Summary
+
+2. Product Analysis
+
+3. Customer & Region Analysis
+
+4. Shipping & Operations
+
+The dashboard includes KPI cards, slicers, trend analysis, revenue analysis, customer segmentation, product performance, and shipping analysis.
+
+---
+
+# Business Recommendations
+
+• Prioritize inventory for high-revenue products.
+
+• Improve delivery performance in regions with higher delays.
+
+• Focus marketing campaigns on the Consumer customer segment.
+
+• Optimize shipping methods to reduce transportation delays.
+
+• Increase inventory planning accuracy using ABC analysis.
+
+• Monitor products with declining revenue trends.
+
+• Improve operational efficiency in underperforming regions.
+
+• Review pricing strategies for low-profit products.
+
+• Continuously monitor shipping performance using Power BI dashboards.
+
+• Support business decisions using data-driven insights.
+
+---
+
+# Conclusion
+
+This project demonstrates an end-to-end analytics workflow using industry-standard tools including Python, MySQL, SQL, Excel, Git, GitHub, and Power BI. The solution provides actionable insights into sales performance, customer behavior, product profitability, and operational efficiency while showcasing practical data analytics skills applicable to real-world business environments.
